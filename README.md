@@ -4,9 +4,9 @@ Ejercicio guiado para aprender el flujo básico de Git (`init`, `add`, `commit`,
 `branch`, `merge`, resolución de conflictos) armando, entre todos, la lista de
 lectura de un club de libros imaginario.
 
-## Objetivo pedagógico
+## Objetivo
 
-Al terminar, cada participante habrá:
+Al terminar, cada aprendiz habrá:
 
 - Creado un repositorio y hecho su primer commit.
 - Guardado varios cambios y revisado el historial.
@@ -18,7 +18,7 @@ No se usa GitHub ni ningún repositorio remoto: todo pasa en el disco local de
 cada persona. Eso simplifica la logística y deja los conceptos remotos
 (`push`, `pull`, `clone` de otro servidor) para una segunda sesión.
 
-## Público y duración
+## Ejercicio:
 
 | | |
 |---|---|
@@ -215,7 +215,7 @@ git revert <hash>
 `git reset --hard` sobre ese mismo commit? ¿Cuándo usarían uno y cuándo el
 otro?
 
-## Notas para quien facilita
+## Notas:
 
 - El error más común en la Parte 2 es olvidar `git add` antes de `commit -am`
   cuando se agregó un archivo *nuevo* (no una edición): `-a` solo incluye
